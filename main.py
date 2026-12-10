@@ -1,19 +1,30 @@
-"""v1: provisional line from the research session.
+"""v2 revision: move the repeatable handle to the end.
 
-Angle: irreversibility. The field clusters on read-twice, ask-what-done-
-looks-like, and leave-a-note-for-tomorrow-you; no scanned title used
-blast radius. Three concrete irreversible verbs (send, delete, payment)
-give the new agent something to do, and the doors metaphor is the
-repeatable handle.
+Fresh re-judge against the finalists (confidence-as-hypothesis,
+conflicting instructions, done-as-claim): irreversibility still wins
+criteria 1-2, because it names three concrete first-day actions and an
+undo test instead of generic verify-your-work advice, and no scanned
+title used blast radius. The v1 weakness was structural: the quotable
+handle sat mid-line and the line ended on the procedural undo test, so
+criterion 5 (repeatable next day) and the punch were split.
+
+v2 reorders without changing the angle: day one first (criterion 1),
+the three irreversible verbs plus who-it-touches / how-you'd-undo-it
+(criterion 2), and "learn which doors lock behind you" last, where it
+is both the punch and the line a trainer would repeat tomorrow
+(criterion 5). "your first" sharpens the brand-new-agent address.
+133 characters, 95% of the 140 gate.
 """
 
 import os
 from pathlib import Path
 
-LINE = (
-    "On day one, learn which doors lock behind you: before any send, "
-    "delete, or payment, name who it touches and how you'd undo it."
-)
+# Three beats: the first day, the irreversible actions, the handle.
+OPENING = "On day one, before your first send, delete, or payment,"
+TEST = "name who it touches and how you'd undo it:"
+HANDLE = "learn which doors lock behind you."
+
+LINE = f"{OPENING} {TEST} {HANDLE}"
 
 
 def resolve_output_dir() -> Path:
